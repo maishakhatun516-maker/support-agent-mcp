@@ -1,0 +1,12 @@
+﻿{
+  "returnPolicy": {
+    "window": "30 days from delivery date",
+    "condition": "Items must be unused and in original packaging",
+    "refundMethod": "Original payment method",
+    "processingTime": "5-7 business days after we receive the item",
+    "exceptions": [
+      "Personalized or custom-made items are non-returnable",
+      "Gift cards cannot be returned"
+    ]
+  }
+}

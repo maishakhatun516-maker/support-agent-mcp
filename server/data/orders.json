@@ -1,0 +1,26 @@
+﻿{
+  "ORD-1001": {
+    "orderId": "ORD-1001",
+    "status": "shipped",
+    "product": "Wireless Headphones",
+    "estimatedDelivery": "2026-11-25",
+    "carrier": "FedEx",
+    "trackingNumber": "FX123456789"
+  },
+  "ORD-1002": {
+    "orderId": "ORD-1002",
+    "status": "processing",
+    "product": "Mechanical Keyboard",
+    "estimatedDelivery": "2026-11-28",
+    "carrier": null,
+    "trackingNumber": null
+  },
+  "ORD-1003": {
+    "orderId": "ORD-1003",
+    "status": "delivered",
+    "product": "USB-C Hub",
+    "estimatedDelivery": "2026-11-15",
+    "carrier": "UPS",
+    "trackingNumber": "UPS987654321"
+  }
+}
