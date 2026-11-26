@@ -1,4 +1,4 @@
-﻿import type { ToolCall } from "../App";
+import type { ToolCall } from "../App";
 
 export default function ToolHistory({ history }: { history: ToolCall[] }) {
   return (

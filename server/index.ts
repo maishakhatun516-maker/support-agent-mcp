@@ -1,4 +1,4 @@
-﻿import express from "express";
+import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import { SupportAgent } from "./agent.js";
@@ -72,7 +72,7 @@ app.get("/", (_req, res) => {
       chat: "POST /api/chat",
       health: "GET /api/health",
     },
-    frontend: "http://localhost:3000",
+    frontend: "http://localhost:5173",
   });
 });
 
